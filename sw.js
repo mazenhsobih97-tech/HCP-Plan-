@@ -1,7 +1,7 @@
 /* Doctor schedule - offline cache
    The app shell is served from cache first so the app opens instantly with no
    network, and refreshed in the background so a new deploy lands next launch. */
-var CACHE = 'doctor-schedule-lite-v1';
+var CACHE = 'doctor-schedule-lite-v2';
 var ASSETS = [
   './',
   './index.html',
