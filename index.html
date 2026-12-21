@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Doctor schedule</title>
+<meta name="theme-color" content="#F2F5F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1715" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Schedule">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjoiRG9jdG9yIHNjaGVkdWxlIiwic2hvcnRfbmFtZSI6IlNjaGVkdWxlIiwiZGVzY3JpcHRpb24iOiJWaXNpdCBzY2hlZHVsZSBmb3IgU2F0dXJkYXkgdG8gV2VkbmVzZGF5LiBXb3JrcyB3aXRoIG5vIGludGVybmV0LiIsImRpc3BsYXkiOiJzdGFuZGFsb25lIiwib3JpZW50YXRpb24iOiJwb3J0cmFpdCIsImJhY2tncm91bmRfY29sb3IiOiIjRjJGNUY0IiwidGhlbWVfY29sb3IiOiIjMEY2RTU2IiwibGFuZyI6ImVuIiwiaWNvbnMiOlt7InNyYyI6ImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBTUFBQUFEQUNBTUFBQUJsQXB3MUFBQUF3RkJNVkVYLy8vLy8vLzcrLy8vKy92NzkvdjcrL2YzOS9mMzgvdjM4L2YzOC9mejcvZno3L1B6MCtQZnY5UFB0OVBMZjZlZkwydGJCMnRUQjJ0UEQxOVBBMHM2NDFNMlV2TEo1bzVsTGZYRWJjMTBTY0ZnU2IxZ1JiMWdSYjFjUGNGY1BiMWNRYmxZUGJsWU5ibFlSYUZJY1gwOGJXa3NYV0VnSWFsRUZaMDRFWjA0QlpFb0tXVVlRVWtNT1VVRU5VVUVOVUVBTFUwSU1VRUFMVUQ4TVR6OExUejhLVHo4TFRqNEhUVDBIVER3SFREc0ZTamtDUnpZQVJ6Y0FSellBUmpVQVFqR1pOdzdlQUFBR3lFbEVRVlI0MnUyY2ZYT3FPQlRHczRhbEtJcTJWd2pRV3F1bFZSRzB0SlpXdmNyMy8xWWJyTHJRZHFjSmdiak9QYzhmblNtZFNmTEx5ZHNUeWtHRE14Y0NBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFHa0FQZGQxZTJMMTkya1I3b2tBZXIyUjcvdWpuZ0RDblpzV01SbTRwd0J3UnlPYldNUWVqUXBYM3g5TUhHSlo5bURzeWdkd1I0NnBJWVEwMHlsSzBCOE1yU1l0QXJYdGlTc2J3QjA3QmtLTlJnTWh3eW5XZ2JUOWw3UURHZzJNTk9LN2NnSHVobmNkcEtlOVIzOTI2RzlGK21CaUlSMm5SV2lvNVl4NlVnRmMzMFlOOUtFR3NvdjBYMy9rNkFvK0ZHRVZEVUZCZ0d2ZnhFY0FiUHJYUmZxQW9QcStDQVczcittUWtnaHdNN2xFMnI1MkRWMU9ib29BV01jZ1l0UjBScElCcmpJQVYrSUFMZWtBSlVjQUFQNGNnUDV0S3ZjVGdIdkxyYzhBdzkzVGZyVUFmVnJCL1U1K2JoTDc5d1UwelFPTVA1NE9PQm00QUc3dnAwOVJuR3ErN1dZQXV0dDV6SzB3SWZ1OWZBZndzSHhKbno0L1RlLzcvV29BK29QcElvNFhPODAyT1lETmJNR3Q0QlBBZTdSN1RDR205N2RWQU56ZVA4V0w1MFhWQUxTSytKbURBTEczL3psK1B0WmVPb0J4QktBSWNjeE9nSmpIejFPbS9SVGdWd2JnbHpoQU13T1FEaVJtQW1hQWFiYjlpekN4OEtGMkhWdEpLQVpBRDNOaG5BTjRZajNiSWRZQkZPZHFEN2Yyc1hZZDJkc0NBTkhTMDFWOEtNSktndXdmbitQcGJha0Fud0t3ZUhsOXlSZ2EraHMvQU8yRWc2SFJVY3RielhOL1pBNEJZcHdCVVQ0Q2k5bmFvNVpTMXltRTRhMExUQUVhZ3ZpOWkxQmRweENhblE4QXh5eEFoVVpRU3JEeXpEUUV1dW10Q3JVL0pZZy9USDNuNnhoa0hrUE1BTTlmQ1ZZT0ljUlpGVzEvU3JEMWFCRjIvUHRyRWZHMHpDRjBPLzBLc0poSHF5UkpWdEY4VVZoUm1CYXhXWHpUQmVVQzBEbjhYZjN6SUFnRW1yOURvRVY4dTRSSkFhaFNBQUFBQUFBQUFQQy9BbmlKSk91bFhJQ241YnRrTFovS0JCaDZEOUxsRGNzRGNIM1NNbHBTWmJUTThVMkpBQmFTTHNZTFYxWUFyR09wMHZGVnVRREhhMHhKMHNxT0FBQUFBQUJrU3NlNnB1amErUUlvaHpxeUVsczFwUUlvcUdYWk51bWlUTFVhRnV0d3JNa0RVRkhIUzdiYlpFMndlcXdmSWFHamhvRVFsZ1dBc2ZHd0RjSXdTTjl4YVllWWRHMnhrNXZkUFF6TXlnRjBSRDR1WXFNb2JuL1VtcjdsMjd5Sm5KM2ZOcG1YaGxWSG9PbnNiOEtEeFBxNFlWZDFleDJJMlpkZ2JldXFGQUNNak1lM0tQZUtKWDJVZTcxUzZKcjMwY2hOQTZrUndFMXZGWW9CaEN1dmlVODRCNnprTlp3SktIeWxuYUdkY0JXcWtXRHplMU5ZdnpjQnFTbW4zQWRxcU4wVlVwc1djZHFkV1B6c2MrS3pFTmFFaE9FMENvWUdBQUFBUFBHWmUrSXpBdmh1SjFicXFwRHF5bWs5c1NMZTVZbzhUOXorY2hyRnFFMXNJWkgySjFjdndRL01YNE85aWFJeGVVdzJXd0Z0a3NjT1VpVkY0RnRQbk5DWWlDaElUdXlKWDBVOThhc3NUNHhSMDF0R3VRaGc2b25mWjJJQXMzZnFpYkdrT1hENEI3M1pjdStKMDJrUmlYbmlLUE5QcEJVRDBCbTdlZ3VpYUVhSGJXMi9DcWtLaWJjaW5uZ2JFMFdWdHc5WXEyVDE5anV4alV6UWhUMnh4SjFZUXgzYmU3QkpJelByVk5GOVRKVjVGcUtWTlEyVXYxQld4RHl4SXZjMHF0S3hqK3UxYy9ZREdJT2hBUUFBT0djQVZkZnIrSHdCc0hMZW5waDJmY2NpcHBIZFBiSE80WC9WMHdKZ2JOanJKRWtlVEpSOVR5emdmK1VDWUlYNnJ6QUlnbVZpL3V1SkRSNVAzR0Vna09DSncrWEQvamlxb0haNlQ4R3FaR1grUEgrcUEvaGJ0OWZoM3BIdEc2TFZ1RHh4c1BKYVB4NUY1SHJpMXNNYmp5Y09OOTBmUThDY2FhQU1UMHdmdmZGOFNoT3VPd3dBNVVhQW9JdGp5UWRQSEc3MmR6bGFPaTA0bE5pNjh2TWNzTml5YmJBQlRPemp3cEgxeEtxMlgxaWJkc0loci9PemcyTk9Wc0lFMEJzNXpScitiMDlNclkxSm1HVTFHZmFOQzBSS0JCamNqVEtkOW8wbnhyV1NOekw4RjJ1dUVqYUEvRm5pTzArczZlekNMQnV4T1dGTE9NTUlNTFliaWt4UHpEeUNXTDhudmhsZjVsYStpajJ4VWpPY1laa2ZRS1RyMEVWZG5wM2hTSmpFK2syOTY1dnlUSm1LMm9PU3Y2bFBFMG9aV0pIVGZ0elFiT2E4WTh4NUpkS3NXaGRZQ29DT09KS2VzV2YyU004VG1vUVkxSFJramRsVG5uSGtWa2tKcWpYQ3V3VUlJMnZDa1RDTUo3dE4rakVUMHBWcWh6L1N5SGpBa1hPT0t6MlA2enNtRFlKVzBWVEFtcGFtTGZSN0ZhWG5HZXdTUkpMMFhZVFMwRXBYSXgyZGJZczNjU1JuaXFxYnZuOXRtMFkxRVdpYXhQRjVVM2R5NTloeUIvN0VzWWwxZFhWWm9xNHVMWXM0RTMvbzhtWnQ1TTl5ZHVmZWpDYStQeWxaYWU1VjErVlBPbGtvVFZ1YVovYW1aTkVpQytWcGc2ekhBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBUENuQWZ3RE9Hc2tOL1lheHY0QUFBQUFTVVZPUks1Q1lJST0iLCJzaXplcyI6IjE5MngxOTIiLCJ0eXBlIjoiaW1hZ2UvcG5nIiwicHVycG9zZSI6ImFueSJ9LHsic3JjIjoiZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFnQUFBQUlBQ0FNQUFBRERwaVRJQUFBQXdGQk1WRVgvLy8vKy8vLy8vdjcrL3Y3OS92NzkvZjM4L3YzOC9mMzgvZno3L2Z6Ny9Qeng5dlhkNk9iTDJ0YkIydFRCMnRQQTJ0VEYxOVBCMHM3QTBzNjgxOUNXdkxON281cEpmM0lXY2xzU2NGZ1NiMWdSYjFnUmIxY1BjRmdRYjFjUGIxWVFibGNQYmxjUGJsWU9ibFlUYkZZS2FsSUVhRThFWjA4RVowNEVaMDBFWmswQlpVd2FXVW9QVWtJR1hrY09VVUVOVVVFTlVFQU1VRUFMVVVBTVR6OExUejhMVHo0S1R6OExUajhKVFQwR1N6c0JSellBUnpjQVJ6WUFSVFFBUWpISDB3ZllBQUFTblVsRVFWUjQydTNkYTN1YVNBT0g4ZkVCbHdqYWJxdWNOaWJ0bWtzM2pSQ01pVjJGQnIvL3Qzb0cwM01FRDV2Z0FQZi94VzY3dmRMVm1SOXpBbWJFaURRNmdpSUFBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBQW9BZ0FRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBdkdJdWg3N3ZEeStyVkt3ZnM0OThmZ21BLzU2aFB4eFBwdFBwWkN4L1ZZM2F2L1Q5cS9IbUkzLzBmUUQ4eCtxZlRDZWVtOFdUdjZvQ2dVdGZWcjYzK2N6ZWVIbzk5QUZ3ZkVNcXE5OTEzbHFHRU1LdzNqcXVKUEJSOGZxWDFlODVnNjRsUDdLd2VyWTdtUTZIQURndTUxZFQxemF6a3RSMVBmdVhhYnZUcTNPbEwvL3pxV2RiWHo5eUsvdjN3SjJNZlFBY2R5Mk5zK3J2R0ZwV2tpM042R1FFeGlvWHB5VHJ5T28zaktmSzEvU09KZ2w0VXg4QVI5VC9QMTVQbHVXbUpMK21KZnVDbnZlUHNzVjVMc2xLc2RwUEgxa1liV0c1Q2d0UUZvQi83VnFpODNQMWJ3aDBaSEZlSzFxY3c3RWthMmkvZldSaENNTlJWNENxQUdSaGRvVXBuc2NVWFcrczVyQnErR213OVNPM1d5MzNrdytBdzBaVGs3ZWlJN2FsSTk1T2xGeGg4YWYyMXZxWEFqUkxWYlNxQXNndnpLd05zRlZzVWYxUGJxdVQ4NUVOTWJnK0I4QUIxLy9ZczNRdHB6UTFYVjVQNnJVQjU5ZHZoSkh6a2NXWlVIVWdLSlJ0QVBLdXBxd1RVTEFKOEc5Y29lZCtaRU84bVF3QnNIY0RjT1ZaTFMyM05MV1c1VjJwMWdUOE5SM2tOd0JDMmxCMDhpTFViQUNLcnFaTmFhcldCR1NkVm9GWk5Wc3RoUUVVOVFCS2xxWS9kY1FmQlIrNUxYcmp2d0d3NzNqcTA1dWk1alRyVVQrZFY4dXNKcFFjdWFvSlFBNEJ1anU2Z0s1cWc0Qy9iZ3FIQUZLQTZVNThBT3pkbndxdFdwZFQ0U1JRMFhFTEFGNFV3SjhBb0FVQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBd1BOOCtEVjdBdmlnVXZ6SmJnQ2YvTjkrQ0FDeTdpOHVMbjR2aUk5N0FWRHJQZkdQTjN1MEFNK2VDNzdZOHUwYkJFQlcvbWg4ZXh1Rzk3OW10Z3AyQWdoV3MzdVZFbjdwRndOb0MvZkw3MTgwREc5dng3SVlQalFTZ0t6OW05djc1V3ExWEM2V3YrUWgzZ05BL0xCVUtYZVB1d0drMGE4L2szM3QxZkkrdkIzTHNtZ2FnSXNQNDl2N3JPNjNaTDRYZ1BsQ3BjejJBckR0SnlXQ1JUZ2VYVFFLd0llTGNTang1eFJtc3dCc0VLeG00eE9OQ1U4QzRHSjB1MXptRjJiekFHUUV3dkZGVXdCYzNOeXZpZ3F6aVFDeXJ1RDJGSTFBK1FBK2pHNVh5d1VBbnVja2pVRHBBRDVjaGFzZGhkbFVBSXZsZmZrQ3lnWndNYjVmTGdDUTJ3M2NYTlFid0Q3MTMyQUFra0RaQW9SNjlkOW9BS1VMS0JYQWg5RSs5ZDlzQUl0bHVlT0FjZ0dFKzlSL1JRRzhleWtBOTZNUE5RVndjYnZhcXpEbnEzRG42K0hoU2kwQVVkcmYrWHA0TXR2cnIxcUdOUVZ3TVY3dWV6bnRLRTFEOU5PWlV2Vy9DTmRPN3I1Mmh6WmFxOXVMV2dMNE8xenVYWnAyWVdtYXdsNkhDOFZhQUxmUWJGdjA0dnM5LzY3bG9zUk9RQ2pYQVh3dHpmWkw5S2ZsSlJ1M2FOb0xtVjNlMWhEQW5qT0FyNE9Bd3RMVU5DdFFiQWl3Y3hBZ3pTYjdteTF4SmlBVWJBQjI5YWltY0ZUckFTU0FwS2pWTXNUNzVBQ3lKWTREaFlJTndGT0RXclJWckdxVHdNM0lOWG1mM3dTWUIzWmFuMHRyQXNvQ3NQOFVZR2NUb0dRRHNHa0NXbWIrdENVNWFOcFMza1NndEJZZ1hCNDRxT3JuQ0RCRlg4SHJ2eEJ0V3c1YTRydEQvcTd5Vm9PRWlqMkF6TjBxeUQwd0lsamRxUWhnY1pkc1I5dldXbTU2WUp0VjJqQlFLTmtEWk5kVDRrb0J6NDZNa2ZYdkp1RkNUUUNyNE4yV0kyTk1ZUnplWjVYV0I1UUY0SkE1d0RjQnNqaC9KWkQxc2U4Q1ZldGZqZ05Yc1MwLzh1K0hSblhkOWNHckZxWE5BOG9hQTRUTHcvdlVlSlVkRzJkK1B6WXUrNDI5aXBXdGZ5bmdjNW9kRzNkbVBFMWh0SGFHb1Ira2gzL2swbFlEaFpwRGdHL0Y2VDBkSE5sdXQ1OE9qdlRTejdPRndwblAwc0N4dm43a1RlUFZkNVA0bUZYTHNnWUJvcVFod0ZIRitSQWxxZWYwdng0ZDIzZThOSWtlRm1vbml0ZUIwLzl4ZEd5U3pvNGFzcFkxQ0JDS2pnRy9OUUt5UEpNZ080blpDNUoxSE0wV3ltY2V4bWthQnRuaDBVRzhmcnc3OHFaRnpRQWNQZ2I4UHJRTzcxWkptcWJKU3Y1cVVZbk13MmdsRWFSZjRvZnc2SHRXWmQwUVVoNUFWcUIzVVJUZHpSY1Z5dVlqei83TFJ5NXJHbEFGQUkwTUFBQlFwMmxndUtSS0FVQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQ0E2Z0M0bTVHRGNsZXYxOFB2MDBkeVVOSi9hd1Rncnh1blR3Nk1QYm1zRFFCL2FndHlZSHJYNTNVQ1lKZ0dPU0NtOFdlOUFJZ08xL1FoTWNRYkFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFvTG9BTkUwRFFGTUJhS2JSa3Y5cUdhWUdnT1lCMEkzc241WmxiWXBBQjBEREFNanE3OXF1R3dTQjY5cmR6ZThCMEJ3QVdsdDBuWENkZm9uaitFdTZEcDJ1YUdzQWFBd0FXZGZPNTNRVlJyUDVmRDZMd2xYNjJkbjgxeDAvVm9rMy9UUUE3QUtnNjVhN1hvVHo3enRrek1QRjJyWDA0b0hBV2JzaUYzVDdEQUE3Mm4vTlhmOVUvVThFMXE1VzFBdGswMFhyZmYrOTRpLzZ5MDlvUFgxWUFCUjhYMmNkUHRzbkoxdzdCU05CZWZYYmJwQlVZTGVQSkhEdHplY0ZRTzdYN1crcC8weEFQMWVBTG1TbmtjWlYySHpvTGs1bGR5WjBBT1NrcFpsZUhHMEJFTVdlcWJWeXJ2OXVrSWJSdkJKYmZzMmpNQTI2aDdRQnpRSmdDanNOdDVaY21OcnlUN2NPR2l3djUyZlVUSmg2MWdIVDJtWUJhT3R1RW0wdHRpaHg5ZmIrZ3dhbEJSUU9hQm9OUUJmZGNMVzlMWit2d3U2MnZsT1RQL0o1WGlrQTg4L3lxMmdBMkQ0RVRHYzV4VFpMdHc0RDh6c05sVHVCbk82czhRRE1ndVk4YXpqTmJUL2lWaENBQzRDWEF0Q1dBS0tLQVlna2dEWUFBQUNBTFIxNkFRQ2JMcUQrZzhCM1NlNGdNSG5ISUxEdUFEUmhCWEhPTkRBT3JHMXpKNmFCdFZvSU1uSjc5S3pmTkZnSXFqK0FmazRmTUV0eTdnYXhGRnlydTRGeVVKOXN2UnVZNUE2Y3VSbFVLd0N0WHJ4NFhwZnpSZHhydGJrZDNJZ0hRdXpmSHdqYVBCSms4MEJJUTU0SnpCYURacjhPQktQWjlrVWdIZ21ySXdCTnp1eVRKUHhCSUFxVFJNNmJOUjRLYlFhQXJFL3ZlK25qUEF5aktBckQrV1BxOWZmb05Ya3N2RFlBeEprd2JUZGVyOU0wWGE5ajF6YkZtV2hzbXZwcW1PalpqdXU2anQwVHZCcld2SmREVzJjLzJrcnRyTVhMb1UwRGtJMldUTFBkenY0aG1oMTJDQUVBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBUUlVQmFMcGhHTG9HZ0VZQ2FCbmZYZ1l4akJZQUdnY2dleFhNNnZiZjk3dlcxOThCb0VFQU5FMllmVGNJSDVQSE1IRDdwbWp5QVpJTkJDQWJmOXRMMDNnMW04MVdjWnA2ZHBQZkRtd2VnSGEyNDBzY1JmTnNuNUQ1UElyaWJGZVZYVytJYVlaWmhSeitmbmpqQUxSRkwwakRuN2NLbTRWcDBDc1dvSm1WdWFJUFBRcTNhUUIwWVFYUGRuMlRBZ3AzVnBKL1pQV2RLcVJ2Q2FFRG9PQlNicHZiOW9rTEU5Zk0zMXZQRUpZVFBLNnJrTWZBc1E0YjBEUU1RTjUrNFdIQk5sR0c3RFRXOFN5c1FtYnhXblpuQmdCeUo0QldzUFhNbVBrcXNISW1nOW1nSVFtcnNsM3dQRXgyRFdpYURDRC93SURjSmtDWFpwSktiUldiU01zNkFISkc4MTU4dDdYWTdyS0RBN2NYRUp0RjF3WkFXM1FYLytZVTI3K0xyVnZzNnFMN3NLaGFIcnI3VHdVYWQycFk3b2todWFlR3JTdDNZTVNhQXlNT0hRTGtEZ0tNaXA0WlpBRGdaUUJ3YUJRQUFGQWpBSGJCR0NEMzFMQXFBbUFNa0xPbUUrZXQ2TXpqcmVzbkRBTHJCT0NZVThQK2w3TjJxUEJpNENxdy9zZXBZUysxRW1oV2NpSElaQ0VvYnlYb0lYL3hwSjEzLzdCU0FzSjEwWjNOcHQ4Tk5BcnVCaHE1TjVDa2dPcWNHcloyclVPZWNXd1lBRjJYbzREbm8vcElqZ0IwUGY4WkVqZXR6S2xoS2FlRzdYb2lMRjc5TGlCYXhVVzNVR1Y1OWl0emFsai93RWVDR3ZkTTRKbXc0L2pYWGlDTVk3dnc1WURzN21wbFRnM1RPVFZzbDRCM3dYcngvUW1QZWJoWUIrOTJ2UnhpVk9iVXNFTWZjRy9nZXdGbm91czhyR001WGdybDJDNWVQempkUFY0TzR0U3cyZ0RJZXZ1dUU4VHBlcjFPNDBCV3Yyand1VEdOZkRkUWsrMmsxY3NlOU83M1pLOXBOUGtWNFlhK0hhei9XQ296ZFNFQTBEUUEyUXJmbVdtYVorMm1ieERBRGlFQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFLZ3VBSjRLYmpRQTNndG9OQURlREdvMkFONE5iRGFBNDk0T0JrQmRBQnkxUDRBd3pIYkpNY29abkxCRHlCNDdoSWdUelJYS0dKeXdSOUR1UFlLeVAzcm51R1hITG1Wd3dpNWhPM2NKRTZib3VjazZMVHZyTzdmNytrZWFzay9nem1OV1RObHBwTE13S2p2WjRLVDM2Z0xZS1hUSFRxSHl2OXJwNTVOc0ZmcHc2QWxnQUhpRnZZS3pRY1BuMlFsUEFOTTFBTHdVZ0NOMkM1Y1RBUGVFcDhZZHR2RXpBRjcrdkFCRDlKTFpDZmYrelhNSmdHTUFISFZpeUdsM2k1ODk5bDkzSE1pWlFXcWZHZlRxZlFBQUFBQUFBRFFFd0ZFbmg1NTJESkR6c1Y0U3dLQldBTnlpM2ZLUE9EdTR5RXdwQjBDRjNkZWRCWFNFUGZXYkF1Q0kwOE5iMlk5RUorMEJYbmN4dUY0QWhoUFhMRG93NTRpVlFOa0VuSzRQbU1rR1FIdmR4d0wrRUU2TkFGeU92Y0oxRTAzTE9RVXdPMnN2Ujg3bS90RnBqb3lLSGxMN3RlOEc2Y0t0RVlEUjMrUGl1eWRtd2QzQW5NRjJLeE93Q3FONTJZbkNKTFZmZVNGWWFDM0xIUS9yQStDdjZhRHdrc2xPQWR5eXRCOG1CV2Z0YVcxaEIrczBManZwMnV1L2R2M0xCcURyWFYzV0I0QS9kWFk4RVNLczRObXdQa3lEd3JQV05HSFpibEIyWE5zczQzbVF3VTBwczhEU0FMZzdUazFyaTU0VThQUDluWm1zL3gyMzNiTjZzTXFPS09PSnNOSW1BU1VCR080WUJXNEsxWExYY1NUNzlHendONCtpZU8xYXU0cGFPOEg3UThaWjYvWC9KNlZOQWtvQ01QbzQzdmtVbGZ4ajIwdlRlRFdielZaeG1ucTIyS2VwMWNwT0djaGs1K2FOTCtzRVlKODNBMlRabW4wM0NCK1R4ekJ3KzZiUUd2dHVXR2wzQXNvRGNPM3VzWEtTdlFSZ2RmdnYrMTNyNis4YW1rNXBQVUJaQUVaWG8rNGVZNmVXOGEzUk40eFdjK3RmdEV4M01xd1hnTDNmRU5kMHd6RDBabThQWUloZVNTT0FFZ0ZjdTNxejMvaFhzd2NvRGNEb2N2ejZiMVBVSkZxcnREbEFpUUN5eGNBL3FOeDljbGJhS2xDcExjQ1ZaN1UwYW5lL080SFg5UU93R1FhZVVidDdMUUtNejBmMUE1QTlGS0RUQk95ekRPeVcxd09VQ0lEZEFwVmJCU3daZ0J3RmRKa0s3cHdDL05GeEozNHRBZXgrS29Ca0RVQ0pVNENTQVl6T3gyOVpDOWd4QTlCS1hBTW9IWUEvY1JrSHFyTUlXRDRBT29IZGEwQ0RjdXUvWkFDajgrcy82UVFLT29CV3Q5d09vSFFBMmJOaEdqT0J2QmxBeDNCdnltMEF5Z1l3OGorNUxZWUJxZ3dBVGdCZ013d3dXMVQybHBqQ3ZoNk82ZzVnc3lCb1V0dmI2bjh3SFYzV0g4REg4MnNFYkczL2UxNkpONEZPQjBBaXYwSEFsdXRmMXI4L2FnS0EwVEFUd0ozaDU5Zi9DZXIvSkFDZUJCak1CcituMVJHRDA5VC9hUUNNTGkvbFhJQVZvUjgzQUlROVBVMzlud2pBNk5LZnVoWURnVy9OditGY2o4NUhUUUtRelFhOW5talREV1JucFhYZDZmQnkxREFBSTM5eVpVdjluQkFwdS84Yi8yVFZjRG9BSS85cTZ2WWFQaExJVGtwMFR0WDlueHJBNktNL3ZYS3lFeUtidWpJc0owSWQyNXY2bDZObUFwQ053R2lhN2JqU3lJNUF5dzRmRzdnbnZmeFBEa0FTR0Q4UmFOamJ3QzA5ZXk1bTRFNG1KNzM4RlFBd0d2b1RTU0RiRDZEVGxNT0N0YzFMOEpidGpxZm4vcW5MLytRQW5naDR6aUM3SlBTT29iZnFmZVVibmF6MmpaN2pUYStIL3VsTFh3RUFHWUh4ZE9JNkErdHBYY3pvZEl3YVJuNnJwMlVQNjA5SFh2eGozMWVoN0pVQWtLME1EaWZUYTgrMUI5MWFMdythM1lIdGVOZlR5ZVdwKzM3RkFHeWFnZlB4VkNMd1hNZTJCMi9ldnFsVjNyNFoyTGJqZXJMeXArTnpmNmhNc2FzRFlOTU8rUDZWVkNCelhiOWtYMnQ4SmIvaXBVcGxyaFNBemVyUTBNOXlYcjlrWDJ2NFViWHlWZzRBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQUtBSUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBRUFBUUFCQUFFQUFRQUJBQUVBQVFBQkFBa0JmSy93SGNFU2J4Vkg0UkdnQUFBQUJKUlU1RXJrSmdnZz09Iiwic2l6ZXMiOiI1MTJ4NTEyIiwidHlwZSI6ImltYWdlL3BuZyIsInB1cnBvc2UiOiJhbnkifSx7InNyYyI6ImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBZ0FBQUFJQUNBTUFBQUREcGlUSUFBQUF3RkJNVkVYLy8vLysvLy8vL3Y3Ky92Lysvdjc5L3YzOS9mNzkvZjM4L3YzOC9mMzgvZno3L2Z6Nisvdnc5UFB2OVBQdDlmUGU2ZWJCMnRTLzBzNlJ1ckIzb3BoSmZYQWFjbHdSY0ZnUmIxZ1JiMWNQYjFjUmJsY1BibGNQYmxZT2JsWW5ZbFFiV2tzUGExUVRWVVVKYWxJRVowNEFaRW9NV1VZUFVrSU9Va0lPVVVJT1VVRVBVRUVOVVVFTFVVQU1VRUVNVUVBTFVEOE1UejhMVDBBTFR6OExUejRLVHo4TFRqNEhUajBIVER3SFREc0hTenNFU2prQ1J6WUFSellBUmpVQVFqRVpXN3F2QUFBT3QwbEVRVlI0MnUzZGEzZmF5QUdBNFNFN0toVmdRRGVFU1dYdXhpYk9FcGNHTzVhRC92Ky82c2pPT2dZRVpoY2tqZUI5djNVUFBjN1JQSXhHUWhjUjBGa24yQVFBSUFBUUFBZ0FCQUFDQUFHQUFFQUFJQUFRQUFnQUJBQUNBQUdBQUVBQUlBQVFBQWdBQkFBQ0FBR0FBRUFBSUFBUUFBZ0FCQUFDQUFHQUFFQUFJQUFRQUFnQUJBQUNBQUdBQUVBQUlBQVFBQWdBQkFBQ0FBR0FBRUFBSUFBUUFBZ0FCQUFDQUFHQUFFQUFJQUFRQUFnQUJBQUNBQUdBQUVBQUlBQVFBQWdBQkFBQ0FBR0FBRUFBSUFBUUFBZ0FCQUFDQUFHQUFFQUFJQUFRQUFnQUJBQUFzQWtBUUFBZ0FCQUFDQUFFQUFJQUFZQUFRQUFnQUJBQUNBQUVBQUlBQVlBQVFBQWdBQkFBQ0FBRUFBSUFBWUFBUUFBZ0FCQUFDQUFFQUFJQUFZQUFRQUFnQUJBQUNBQUVBQUlBQVlBQVFBQWdBQkFBQ0FBRUFBSUFBWUFBUUFBZ0FCQUFDQUFFQUFJQUFZQUFRQUFnQUJBQUNBQUVBQUlBQVlBQVFBQ2c4d1RROGYxMnUrMzduVnorZWp2KzY3NS9DWUNjYXZ2RDhYZzBHbzNIL1J3SStNSG85WThQTDMwQTVKRS9HcmRjeDdKc3gyMk5oeGtQUWpzWVgzbU9iVm1PNncxSDdRNEFNcC85TzJQUHVSQ3ZOWjNXeU04V1grQTJmLzN4cXUyTitqNEFNaDcvWU9UV2hEQ3JwbWxXRFNFYTN0alBjdnhibGhBeS91Tm1WUmx3L0tFUGdFeTdIRGxDbXFWZlgwS3BSc0hOVG9BLzhob2ladmVhYVFxck5id0VRSlpUOE5nUk5TbCtaNWpaQ2ZDSHJib3czLzF4VVJQVzhLb0RnQXpIM3hXMTB2c2hFSVpSeitoYjJBbjZscWlzL0hFbHdCbjdBTWhzQVhBVk5FVjVkUWhFVmRqWmpFR3NyN3IyeCtXL1RXL1lCa0NHRThEYVYxQ0lQNHlhbDgwVWNOV1U2L3FVaUlKT0FZVUUwQjdaSlZQa05BWnFCVmd5TnY2NExEVmEvUTRBc3RrRDlGc05JVGZHUUszRlIrMHNwaDluWXc4UXIwR0VOL0lCa05WUldIVnovQldKWml1RHBiaWFmc1RtOUtOTXVHTUFaQVpBR0VrQUxsckRMQUJZeVFBY0FPUU5vQUdBOHdaUUJ3QUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFwd0dnODlaT0FLbm43d0R3KzFNQU9QYllCLzIzUG8rM0EzajNzWlQ2dkIzQTU5K2ZDb3FpUUJSaCtQdkQ2K3VicjIvZC9QUTJMZ2Q1QmRCN3VQdWFkamMvdC8wWUZFM2VmZXI2ZXRndmdnSHRBWFNDNGZXM2hXcSsrS3N2eTYwQW51NFhhWGUzM0E3ZzdVTXYvOWh2c1FFQUhEcjhOMnB6enIvTjN6WGREdUJ4TmsrN3V4MHp3TnBIRjR1djEwRUhBQWVNZi85bCtOY3FEQURsZG5FejdBRGdINC8vdFpwSDV3VUdvQWdzRm5wUEFob0Q2S2p4VHh5Q0lnR0lkd1EzT2d2UUYwQW4yREwrUlFQd1RXc0JRdWY1Lzl0SkFOQmJnTkI0L0xjTndWWUFGM29DVUFLdUFmQjN4Mys0ZGZ6bjAyZlBTQVRRMEJTQVdnZG9LMEJUQUozKzErMEFaays5aStUN0FwN3ZVaC8vK1NSS3ZDK2dMTHpsZFB2L2E2SHJLU0doN1E3ZzIzeUhBQ3Y1enFBZDM4R2psYndEa3ZLaSs3UmorbEhMQUFEOG5RbmdneStobS9BbFZOL0I1Mm42QUdZUGc0YVVtOU9QdldzQ1VNc0FUVThJaVFKT0FQUFpZNjloeU0waENQK2N6N1BZQnlUd3EzeWtiM0h6SHdBY1pRWHcxeGpVVmtlZ1ZDdnQzQWtmY1FwUS9OWnZENjRLKy9rRGZacXVBdlFFTU53NUFjU0RFTnByQW1wcUZYNHp6NlJidFFxb0dLdmozK2c5N1Q0QTBmVlFVR2k2Qi9qd1d6aXdSTzMzSUppbWNKNW44NHk2VVJQUXU3MkFySW1MajVjZmk2OWFuZzNTRVVBbitMcjRjQzBlRG13MTdwV3lsTktNN3hWMm54ZVpBWmhQSTYrdUNKaUdsRWFsSW9UVlhYNTgvUEcvUGdDT2Nnendhd3graEc5UDZoUEM5cUpaZHVNZkwwSzZ6dHN1cU9FT2ZuNDgvcG9lQitnSllMSFBXbXdXVFQzSHF0Y2J0dU9GeThrODB5WmgxSFh0WnIzZXROMWU5TERINmxQVFJZQ1dBSzQvV2dQK0dvVEZNbnJzOVhyUDBjL1pkSjV4ZDdkaHRCejBlbmRSOURqWmEvSUJ3TEVCek85dkovZVBqNCt6U2ViRC96SUZUYVlQajQrTDI4bWUreDRBSEIzQTY1NWdOczh0OWNmdjkvNHdBSTUzRkZqSUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBT0E4QWR6UFRyQjdBT3dMNE9icDhRUjcrZ3FBL2JycW5XaFhBTmduZit6V0cvV1RxMUczUjIwQTdBWEFFU2VaQllCOUFjaWFQTG1xRWdEN3p3RFYwL3YrbTh3QUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFEQWJnQkd0Vkl1VjZvR0FNNFNnSHg3VlpBcEFYQitBTXBDTkIzWDgxeW5LWkplSFFpQTB3Wmdpb2I3SllxV3l5ajY0amFTM3Q3M09rdmtrQVJBK2dEVUp1eEY4OG5OZEhvem1VYzlLMUdBTkhQNmdrc0FwQXlnTEt4Qk9QbjFjT2I3U1Rpd0V2WUM2ci9VN1J5cWY3aExBc0NCQUF6WjZJWHZYZ3N4Q1hzTmFXeU1mOFB0aFQ4ekwreXBYVklaQUdrQ01OZGZ6aHUvTzg3Y21DUjYwY05kRGozRXU2UXlBTklESUVWajhIM2wxUUN6NzRQRzZpdUU0MG5pZVpETCt3Tm1nK2VFQ1FrQXh3TVF2eGw0N2IyQU4rdXZjVFozdnNFNzVSSW1KQUFjRVVCbGMzRGpUVjVabVNUcWc0ZmMzaDh5ZXhqVWhRUkFXZ0FTWHMrKy9oN3YrTzNCZC9uZC8zOFgycnVtQUFCa0FXQ1pKNEFsQUZJRVlDWURNRmVNTkhOOXRNaWl1ZXM0QUFDSEx3STMxZ0JySDVUVmJqak5hL2luWWJjcVdRU21Cc0JRWCsvL3JtN3kvNnF2bkxHNmplMW9rdE1xY0RhSmJJNEMwandSVkpiZTZ2dGhKMHRQbHRjWENtNDBuMHh6YURKWGh5U2NDRW9WZ0xEQzl5OElueTNDalhOdkpTVmdFUzF6S0ZxbzhTOEJJTjBmZzV6bC9kc3VmbnEvZEJLK2NsSTBYUytIM0thUS9CaVVMb0I0SGJnTUo3ZnhJOWR1SitFeStWTTUvUnI4OFI4R3dNRUFSRVhZM1dnWlBqNkd5NmhycjV3RmZIL1JZRG1IUHI1SUVRQ0hBMUFic2VaNDNWNnY2em0xL0w3clhCS1dHNENYbmI1WnI1dWljSmNFQXVBb0FFU3A4dkxGTnlzbExncy9Td0N4QVNrTE4vb0FPQ0lBN2d3Q0FBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQ0FINE1BY0tvQStEbjR2QUZ3UWNoNUErQ1NzUE1Hd0VXaDV3MkF5OExQRzhDK040WTRlZHdZNG5CalNOb0E5cm8xckNLY3ZHNE5jMFNGVzhOU0JiREh6YUh4UTRMdTg3azU5UDZEUndRQjRFQUFhdnV0UC8vbExseDdXR2o4aUpEYnZHNFB2MTF5ZTNpYUFLckpENGxhK1dDNTVEM245NENJWjY5VUJrQ0tNOEErajRpNXovTVJNZmM4SWlaRkFEd2tDZ0FBWUEyd2N3MGdSWFB0YWJLWnJnSy9ENW84S0RKTkFCOC9KVXl0RS9KOFZLekhVVUNLQU9TblJ1OXg5V0hSajczR0o3bDZxc0Q2OGlNbkFaTWZYeXpKVVVDS0o0SXFhZ29Zdk4va0F6VUJWTlkzc2hNKzMwMXk2TzQ1ZERnUmxDb0FXYTU1N3dVTUlxOVdsaHRLckc0WTVWRFl0YmI4T2dtQVkvMFlKR1ZkN2VKL0xmUHYxQzYzTG1YQ3dZSzAzQnl5SksrTVNSdUFNSVFTRU01dUo1UGJXYWpHWHhpSkg4b3BnNStEMHdZUWIyUG5kWVlQdTg2MlRWNHlxemxrbGdRQVVnZWc5Z0xDdEJ6WGRTeFR5SUs5T2hRQVJ3QWdmaSswS2x3VmZKWUFSS2tjejdqbDR0MFpBSURqQU9ET0lBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUg0TkJNQ0pBdUI2Z0xNR3dCVkI1dzFncjJzQ1l5WkhyUVFBVFFEc2RWV3dxQno5QVlJVkF3QTZBTmpydm9ENFAxM1VqOWhGL0ZSS0V3RDVBOWpyemlEMXZ4MnZkOXk2YnZNWUFnQndJSURLK3YzaDhkM2hhOGNDOHBPYUpKYVB4eTJNSnM0UkJBRGdNQUR5MDBYdngrcmR3VDk2RjZ0M0IwdERUUktUNmV6SVRSNGkrM0FCQURnTVFQejRqNDBuaEt5TlN6eEpERks0OWZ2MnFkYzQrS2dUQUljQjJPY0pJWjlxM2FkWk9nOS9PUHpzTkFBT0E3RFhNNEtzZE1aLzQzbGtBTkFVUUZvUGlacis5QTUrUHdFQW1BRUFzQ2NBTitHbm5oTllBOWdBMkEvQXlFczR5UnMvSy9qUDFXSDVjLzFad1ZvZkJWU0ZNL1lCc0I4QUkrSHN1NngxdzVWOXdEVHMxbFpIUmV2ekFBRFl0ODZ3ZFpId3hFVTFoYTZmQ2R3WUZwM1BCQnJDQThCK1hWMDJ4YjlFd2pKUXJRTGVkdkd6ZUFXd3NUTFgrTGVBVXMwYkFXQ3YydVBFR2JjVXZ3NWlQcG5keitmM3M4azhma0ZEcVRpL0JwWkZNOUF4SFFIRWh3R0p2d2VyT1dBUlBYMi91L3YrRkMzVTkxOFc2SHFBcXJESGJRRHN1d3FzSlY2R1V6SkUwKzNPbHN0WlBDMGJwU0pkRWFTT1VIUmNBbWdKUUxYdDFRdHFMcTQxYmJ0WkUwVjdiNlNtU3dBOUFleTRMTlQ0TmU2bVVhenhOMHZXc01NYVlQOTlRSFhyZVJkcG1LWlJzQ3VDOWQwRGFMb0xhSStza2lsT0tGbHF0SmdCRHYwNW9NQnBlaHBRV3dDZHE4OU5XVDZkOGYvRHFIbkRTd0NjN1JSUUViYW1FNEN1QURwQnZ5bE9aZ3FRaHE0ckFHMEJ2UHdtWEdFRmNMNEFYczRGbklnQVV6VDdRUWNBZjNNbjBQZWJwWlBZQ1VoVDA1T0FlZ09JZHdLbDRwM3dTZHdCdU5ydUFIUUc4UHFqWUlrRndOa0NlRmtHMUlvKy9qVmhqVG9kQVB6RE04S0ZmMXhVVlZpdGZqc0F3RDg4R3pBcStCd1FqLy9RRHdEd0Q3dU1CUlR0bDkvMzYzOWhhejcrbWdPSUJiaWlxTHNCVXdobnBQbjQ2dzRnNkhUR1hxT1FrNENzaWd0My9Qa3lBTUNoeHdJdFcwMENCVHNqRUYvT1lIbGp2eE1BNEdBQnc1SGJWQk9xTE5UT1h6U2NxNUd2LzlZdEFJRGdVazBDVGtNUktJYUJVbnpkWXMxcGpZTUNqSDhoQUtoSjRFb1JhTWJycXFwUjBuenc0MHZaR280M0h2cUYyTFRGQUJCMC9PRzQ1ZG9YOFVZMnFsVlR5NnJWbDdWcTFYSmJhdmc3QVFDT1MrQnFQR3E1VGxQckUwTm0wM2E5b1JyK3k2SnMxOElBQ0lMUHZwb0d4a0hMY3gzSDBqRGJjVHd2R0kySG5hSjgrd3NHNEdVYThJUGhhRHdlajNSTS9iT0dnVitjTDM4QkFid2VFNmphR2hiL3V5NEx0em1MQjRBQVFBQWdBQkFBQ0FBRUFBSUFBWUFBUUFBZ0FCQUFDQUFFQUFJQUFZQUFRQUFnQUJBQUNBQUVBQUlBQVlBQVFBQUFBSnNBQUFRQUFnQUJnQUJBQUNBQUVBQUlBQVFBQWdBQmdBQkFBQ0FBRUFBSUFBUUFBZ0FCZ0FCQUFDQUFFQUFJQUFRQUFnQUJnQUJBQUNBQUVBQUlBQVFBQWdBQmdBQkFBQ0FBRUFBSUFBUUFBZ0FCZ0FCQUFDQUFFQUFJQUFRQUFnQUJnQUJBQUNBQUVBQUlBQVFBQWdBQmdBQkFBQ0FBRUFBSUFBUUFBZ0FCZ0FCQUFDQUFFQUFJQUFRQUFnQUJnQUJBQUNBQUVBQUlBQVFBQWdBQmdBQUFBRFlCQUFnQUJBQUNBQUdBQUVBQUlBQVFBQWdBQkFBQ0FBR0FBRUFBSUFBUUFBZ0FCQUFDQUFHQUFFQUFJQUFRQUFnQUJBQUNBQUdBQUVBQUlBQ1EzdjBmcDd0aTM2VGd1cTRBQUFBQVNVVk9SSzVDWUlJPSIsInNpemVzIjoiNTEyeDUxMiIsInR5cGUiOiJpbWFnZS9wbmciLCJwdXJwb3NlIjoibWFza2FibGUifV19">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="data:image/png;base64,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" sizes="192x192">
+<style>
+:root{
+  --bg:#F2F5F4; --surface:#FFFFFF; --fg:#14201D; --muted:#5A6A66; --line:#D8E0DD;
+  --accent:#0F6E56; --accent-ink:#0B4F3F; --accent-soft:#DCF1E9; --on-accent:#FFFFFF;
+  --warn:#8A4F00; --ok:#1B6B3A; --danger:#A32D2D;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0F1715; --surface:#17211E; --fg:#E7EFEC; --muted:#9AAEA8; --line:#2A3A35;
+    --accent:#5DCAA5; --accent-ink:#BDEBDB; --accent-soft:#1B3A31; --on-accent:#08241C;
+    --warn:#F0C070; --ok:#7BD99A; --danger:#F09595; color-scheme:dark;
+  }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--fg);
+  font:400 16px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;
+  padding-top:calc(14px + env(safe-area-inset-top,0px));
+  padding-right:max(14px,env(safe-area-inset-right,0px));
+  padding-bottom:calc(30px + env(safe-area-inset-bottom,0px));
+  padding-left:max(14px,env(safe-area-inset-left,0px));
+  -webkit-font-smoothing:antialiased;
+  overscroll-behavior-y:contain;
+}
+.wrap{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+h1{font-size:24px;line-height:1.2;margin:0;font-weight:700;letter-spacing:-.02em}
+h2{font-size:17px;line-height:1.25;margin:0;font-weight:600;letter-spacing:-.01em}
+.muted{color:var(--muted);font-size:13px}
+.top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.saved{font-size:12px;color:var(--muted);margin-top:3px;min-height:16px;font-variant-numeric:tabular-nums}
+.saved.ok{color:var(--ok)}
+.saved.bad{color:var(--danger)}
+.block{display:flex;flex-direction:column;gap:10px}
+.sechead{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.sechead h2{flex:1;min-width:0}
+.sechead .muted{flex:none;white-space:nowrap}
+input[type=text],input[type=search],input[type=time],textarea{
+  font:inherit;font-size:16px;color:var(--fg);background:var(--surface);
+  border:1px solid var(--line);border-radius:10px;padding:0 12px;height:44px;
+  min-width:0;width:100%;-webkit-appearance:none;appearance:none;
+}
+textarea{height:84px;padding:10px 12px;font-size:15px;line-height:1.45;resize:vertical;-webkit-appearance:none}
+input[type=search]{-webkit-appearance:none}
+input::placeholder,textarea::placeholder{color:var(--muted);opacity:.75}
+input:focus-visible,button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button{
+  font:500 15px/1 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;
+  color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:10px;
+  min-height:44px;padding:0 14px;cursor:pointer;-webkit-user-select:none;user-select:none;
+  display:inline-flex;align-items:center;justify-content:center;
+}
+button:active{transform:scale(.985)}
+button.on{background:var(--accent-soft);color:var(--accent-ink);border-color:var(--accent)}
+button.main{background:var(--accent);color:var(--on-accent);border-color:var(--accent);font-weight:600}
+button.sm{min-height:40px;padding:0 12px;font-size:14px}
+button.icon{width:44px;padding:0;font-size:17px}
+button.ghost{background:transparent}
+button[disabled]{opacity:.4}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:44px;padding:0 13px;font-size:14px;border-radius:999px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:0}
+details.panel>summary{
+  list-style:none;cursor:pointer;padding:14px 16px;min-height:52px;display:flex;align-items:center;gap:10px;
+  font-weight:600;font-size:16px;
+}
+details.panel>summary::-webkit-details-marker{display:none}
+details.panel>summary .plus{color:var(--accent);font-weight:700;font-size:19px;line-height:1;width:14px;text-align:center}
+details.panel[open]>summary{border-bottom:1px solid var(--line)}
+.panel .body{padding:14px 16px;display:flex;flex-direction:column;gap:12px}
+.list{display:flex;flex-direction:column;gap:10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 14px;display:flex;flex-direction:column;gap:10px}
+.name{font-weight:600;font-size:16px;overflow-wrap:anywhere;line-height:1.3}
+.today{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--accent-soft);color:var(--accent-ink);border-radius:10px;padding:8px 11px;font-weight:500;font-size:14px}
+.today .hrs{overflow-wrap:anywhere;flex:1;min-width:0}
+.pill{font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--muted);overflow-wrap:anywhere;white-space:nowrap}
+.pill.hit{background:var(--surface);border-color:var(--accent);color:var(--accent-ink);font-variant-numeric:tabular-nums}
+.acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.acts .spacer{flex:1 1 0;min-width:0}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.grid2 label{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+.grid2 label span{width:44px;flex:none;font-weight:600}
+.grid2 input{height:44px;font-size:16px}
+.editor{display:flex;flex-direction:column;gap:10px;padding-top:4px}
+.empty{border:1px dashed var(--line);border-radius:14px;padding:20px 14px;text-align:center;color:var(--muted);font-size:14px}
+.ord{width:28px;height:28px;border-radius:50%;background:var(--bg);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:13px;flex:none;font-variant-numeric:tabular-nums;font-weight:700}
+.err{color:var(--danger);font-size:13px;min-height:18px}
+.warn{background:var(--accent-soft);color:var(--accent-ink);border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.45}
+.foot{color:var(--muted);font-size:12px;text-align:center;margin:4px 0 0;line-height:1.5}
+.planrow{display:flex;align-items:center;gap:10px}
+.planrow .name{flex:1;min-width:0}
+.planrow input[type=time]{width:134px;flex:none;height:42px;padding:0 6px;font-size:15px;font-variant-numeric:tabular-nums}
+.planmeta{color:var(--muted);font-size:13px;line-height:1.35}
+.toast{
+  position:fixed;left:50%;transform:translate(-50%,20px);bottom:calc(20px + env(safe-area-inset-bottom,0px));
+  background:#14201D;color:#fff;border-radius:999px;padding:11px 18px;font-size:14px;font-weight:500;
+  opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;z-index:20;max-width:calc(100vw - 32px);
+  text-align:center;
+}
+@media (prefers-color-scheme: dark){.toast{background:#E7EFEC;color:#0F1715}}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){button:active{transform:none}.toast{transition:none}}
+@media (min-width:420px){.grid2{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <div>
+      <h1>Doctor schedule</h1>
+      <div id="saveState" class="saved" aria-live="polite">Saved on this iPhone</div>
+    </div>
+  </div>
+
+  <section class="block">
+    <div class="sechead">
+      <h2>Who is available today?</h2>
+      <span id="cnt" class="muted"></span>
+    </div>
+    <div id="filter" class="chips" role="group" aria-label="Filter by day"></div>
+    <input id="s" type="search" placeholder="Search by name" aria-label="Search by name" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+  </section>
+
+  <div id="list" class="list"></div>
+
+  <section class="block">
+    <div class="sechead">
+      <h2>Today's plan</h2>
+      <span id="pc" class="muted">0 doctors</span>
+    </div>
+    <div id="mode" class="chips"></div>
+    <div id="plan" class="list"></div>
+  </section>
+
+  <details class="panel" id="addPanel">
+    <summary><span class="plus">+</span> Add a doctor</summary>
+    <div class="body">
+      <input id="nm" type="text" placeholder="Doctor name" aria-label="Doctor name" autocomplete="off" enterkeyhint="done">
+      <div class="muted">Pick the days, then type the hours for each. A day with no hours means the doctor is not available.</div>
+      <div id="newdays"></div>
+      <div class="acts">
+        <button id="add" class="main">Add doctor</button>
+      </div>
+      <div id="aerr" class="err" role="alert"></div>
+    </div>
+  </details>
+
+  <details class="panel">
+    <summary><span class="plus">&#8644;</span> Backup</summary>
+    <div class="body">
+      <div id="store" class="muted"></div>
+      <textarea id="bk" aria-label="Backup data" placeholder="Tap Copy data, or paste an old backup here and tap Restore" spellcheck="false" autocapitalize="off"></textarea>
+      <div class="acts">
+        <button id="bcopy" class="sm">Copy data</button>
+        <button id="brest" class="sm">Restore</button>
+      </div>
+      <div id="bmsg" class="muted"></div>
+    </div>
+  </details>
+
+  <p class="foot">Works with no internet. Every change is saved on this iPhone as you make it.</p>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+'use strict';
+
+var KEY = 'visits-schedule-v2';
+var RECOVERY_KEY = KEY + '-recovery';
+
+var BASE = [{"n":"Ahmed el desoky","d":{"0":"2:30 pm","2":"2:30 pm"}},{"n":"Amanoel Loka Aziz","d":{"6":"3 pm","1":"6 - 8 pm","2":"6 - 8 pm"}},{"n":"Amir Shawki","d":{"6":"10-6 PM","1":"10-6 PM","2":"10-6 PM","3":"10-6 PM"}},{"n":"Asaad Mounir","d":{"2":"1:30 pm","3":"1:30 pm"}},{"n":"Ayman Henain","d":{"6":"8 - 9 pm","1":"8 - 9 pm visit","2":"8 - 9 pm","3":"8 - 9 pm"}},{"n":"Ezzat abdelfattah","d":{"6":"9-11 pm","0":"9-11 pm","2":"9-11 pm"}},{"n":"John Ibrahim","d":{"6":"7:00 El Mahaba","0":"8:30 pm","2":"8:30 pm","3":"8:00 El Mahaba"}},{"n":"Karam Fahmy","d":{"6":"6:30-10 pm","1":"6:30-10 pm","2":"6:30-10 pm","3":"6:30-10 pm"}},{"n":"Khalid Emad","d":{"6":"4 - 10 pm","0":"4 - 10 pm","1":"4 - 10 pm","2":"4 - 10 pm","3":"4 - 10 pm"}},{"n":"Mohamed abdelsalam","d":{"6":"4 - 10 pm","0":"4 - 10 pm","1":"4 - 10 pm","2":"4 - 10 pm","3":"4 - 10 pm"}},{"n":"Magdy Kamal","d":{"6":"5- 6:30 pm","0":"5- 6:30 pm","1":"5- 6:30 pm","2":"5- 6:30 pm","3":"5- 6:30 pm"}},{"n":"Maged Ramsis Fahmi","d":{"6":"5 - 5:30pm","1":"5 - 5:30pm","3":"5 - 5:30pm"}},{"n":"Maher Boktor","d":{"0":"5-10 pm","1":"5-10 pm","2":"5-10 pm","3":"5-10 pm"}},{"n":"Mamdouh Maher","d":{"2":"12:30"}},{"n":"Mark Onsy","d":{"0":"5 - 7 pm","1":"5 - 7 pm","3":"5 - 7 pm"}},{"n":"Medhat Barsom","d":{"6":"11 - 1:30 pm","1":"11 - 1:30 pm","2":"11 - 1:30 pm","3":"11 - 1:30 pm"}},{"n":"Mervat Wasef","d":{"1":"5 - 8 pm","3":"5 - 8 pm"}},{"n":"Mina Maher Boktor","d":{"0":"06:30 - 10 pm","1":"06:30 - 10 pm visit","2":"06:30 - 10 pm","3":"06:30 - 10 pm"}},{"n":"Nader Habib Ibrahim","d":{"6":"1:30 - 3:30 pm","1":"1:30 - 3:30 pm","2":"1:30 - 3:30 pm","3":"1:30 - 3:30 pm"}},{"n":"Osama Louis","d":{"1":"8:30 - 10:30 pm visit","2":"8:30 - 10:30 pm","3":"9:00 pm"}},{"n":"Perta Edward","d":{"6":"3 - 5:30 pm","1":"3 - 5:30 pm","3":"3 - 5:30 pm"}},{"n":"Ramy Raafat","d":{"6":"10 am","1":"7 pm","2":"5 pm","3":"7 pm"}},{"n":"Sameh Emil Sedek","d":{"6":"11-12 pm","2":"11-12 pm"}},{"n":"Shenoda Mousa","d":{"6":"9 pm Markmorkos","0":"3 pm Marymorkos","1":"5:30 pm Mrkz Loka","3":"5:30 pm Mrkz Loka"}},{"n":"Yousef Alfons","d":{"6":"12 pm or 7 pm Clinic","1":"12 pm or 7 pm Clinic","2":"10 am El 3zraa","3":"10 am El 3zrfaa or 7-9 pm Clinic"}},{"n":"walaa bayomi","d":{"6":"7:30 pm","1":"7:30 pm","3":"7:30 pm"}},{"n":"Gerges Boshra","d":{"6":"4:30- 12:30 pm","1":"4:30- 12:30 pm","2":"4:30- 12:30 pm","3":"4:30- 12:30 pm"}},{"n":"Fekry Basta","d":{"6":"6 - 10 pm","0":"6 - 10 pm","1":"6 - 10 pm","2":"6 - 10 pm","3":"6 - 10 pm"}},{"n":"Ahmed Allam","d":{"0":"6 - 10 pm","1":"6 - 10 pm","3":"6 - 10 pm"}},{"n":"faten Fayez","d":{"6":"3 pm","2":"6 pm","3":"6 pm"}},{"n":"Amgad Ibrahim","d":{"6":"8 pm","1":"20:00","2":"8 pm"}},{"n":"Saher Ebrahim","d":{"2":"2:30 - 3:30"}},{"n":"Khaled Hamed","d":{"6":"8:30 or 9"}},{"n":"Helmy Abdelrhman","d":{"6":"12:00 - 6:00 pm","1":"12:00 - 6:00 pm","2":"5:00 - 9:00 pm","3":"3:00 - 9:00 pm"}},{"n":"Abdelrhman elbokery","d":{"0":"8:00","1":"8:00","2":"8:00","3":"8:00"}},{"n":"Yasser elsayed","d":{"6":"11-1 or 1-3","0":"11-1 or 1-3","1":"11-1 or 1-3","2":"11-1 or 1-3 ( best time 1:30 )","3":"11-1 or 1-3"}},{"n":"Yasser Hozyaen","d":{"6":"5:30 or 6","1":"5:30 or 6","2":"5:30 or 6"}},{"n":"Amr Gamal shawky","d":{"6":"5:00 or 5:30","2":"5:00 or 5:30","3":"5:00 or 5:30"}},{"n":"Gamal Shawky","d":{"6":"5:00 or 5:30","1":"5:00 or 5:30","2":"5:00 or 5:30","3":"5:00 or 5:30"}},{"n":"Osama Elrefay","d":{"6":"2 to 6 ( 3 best time )","1":"2 to 6 ( 3 best time )","2":"2 to 6 ( 3 best time )"}},{"n":"Ahmed elmahmoudy","d":{"6":"4:30 ( 4 pm )","2":"11:30"}},{"n":"ahmed yehia hegab","d":{"0":"10 AM"}},{"n":"Hazem Mansour","d":{"1":"1:00"}},{"n":"vector fdlallah","d":{"6":"8:00 - 11:00 pm Clinic","0":"8:00 - 11:00 pm Clinic","1":"8:00 - 11:00 pm Clinic","2":"4:00 pm EL Raeii Hospital","3":"8:00 - 11:00 pm Clinic"}},{"n":"Akram edward","d":{"6":"(7-9) clinic - ( 10 ) El 3zraa","0":"12:00 El 3zraa","1":"( 7 - 9 )or 5:00 El 3zraa","2":"( 7 - 9 )or 5:00 El 3zraa","3":"7:00 - 9:00"}},{"n":"Bassem Zaref","d":{"6":"6:00 - 9:00 PM","0":"4:30 Shobra","1":"2:00 - 4:00 PM","3":"2:00 - 4:00 PM"}},{"n":"Amal Gamal","d":{"6":"19:30","1":"19:30","2":"19:30"}},{"n":"Mahmoud Saleh","d":{"6":"7 - 10 pm","0":"7 - 10 pm","3":"6 - 8 pm"}},{"n":"Medhat Abo Elfetoh","d":{"0":"All Day"}},{"n":"Atef Wadeai","d":{"6":"7-9 pm Clinic","0":"12 pm Marymorkos","1":"7-9 pm Clinic","3":"7-9 pm Clinic"}},{"n":"Hossam El Khobry","d":{"6":"1 to 8 pm","0":"1 to 8 pm","1":"1 to 8 pm","2":"1 to 8 pm","3":"1 to 8 pm"}},{"n":"Mina Zaref","d":{"6":"4:30 - 11:30 pm","0":"4:30 - 11:30 pm","1":"4:30 - 11:30 pm","2":"4:30 - 11:30 pm","3":"4:30 - 11:30 pm"}},{"n":"Tarek Roshdy","d":{"6":"8 or 9 or 10 pm","1":"8 or 9 or 10 pm","2":"8 or 9 or 10 pm","3":"8 or 9 or 10 pm"}},{"n":"Magdi aziz","d":{"6":"6 - 11 pm","0":"6 - 11 pm","1":"6 - 11 pm","2":"6 - 11 pm","3":"6 - 11 pm"}},{"n":"Emad Fawzy","d":{"6":"10 am","0":"12 pm","1":"10 am","2":"10 am","3":"10 am"}},{"n":"george safwat","d":{"6":"10-12 pm","1":"10-12 pm"}},{"n":"samy elmenawy","d":{"6":"till 2 pm","0":"16:30"}},{"n":"Malak micheal","d":{"0":"1:30 pm","3":"1:30 pm"}},{"n":"Emad Walliam","d":{"1":"2 pm","3":"2 pm"}},{"n":"Nerin Okasha","d":{"3":"11:30 Cath"}},{"n":"Rafik Walliam","d":{"3":"11:30 Cath or Clinic"}},{"n":"Amr El Hussiny","d":{"1":"11:30 Clinic"}},{"n":"Ahmed Naguib","d":{"1":"11:30 Cath"}},{"n":"Hassan Mekawy","d":{"1":"11:30 Echo"}},{"n":"Mohamed ElKelany","d":{"1":"11:30 Echo"}},{"n":"Mohy El Abady","d":{"1":"11:30 Cath"}}];
+
+var DAYS = [
+  {k:6, l:'Saturday',  s:'Sat'},
+  {k:0, l:'Sunday',    s:'Sun'},
+  {k:1, l:'Monday',    s:'Mon'},
+  {k:2, l:'Tuesday',   s:'Tue'},
+  {k:3, l:'Wednesday', s:'Wed'}
+];
+
+var state = {docs:[], manual:false};
+var filter = null, search = '';
+var editing = null, confirming = null, newDays = {};
+var storeOk = true, corrupt = false, timer = null, toastTimer = null;
+var $ = function(id){ return document.getElementById(id); };
+
+function el(tag, attrs){
+  var e = document.createElement(tag), k, v;
+  for(k in (attrs || {})){
+    v = attrs[k];
+    if(v === null || v === undefined) continue;
+    if(k === 'class') e.className = v;
+    else if(k === 'text') e.textContent = v;
+    else if(k === 'value') e.value = v;
+    else if(k.slice(0,2) === 'on') e[k] = v;
+    else e.setAttribute(k, v);
+  }
+  for(var i = 2; i < arguments.length; i++){
+    var c = arguments[i];
+    if(c === null || c === undefined || c === false) continue;
+    e.appendChild(typeof c === 'string' ? document.createTextNode(c) : c);
+  }
+  return e;
+}
+function uid(){ return 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2,6); }
+function dayByKey(k){ for(var i=0;i<DAYS.length;i++) if(DAYS[i].k===k) return DAYS[i]; return null; }
+function dayName(k){ var d = dayByKey(k); return d ? d.l : ''; }
+
+/* ---------- reading the free-text hours ----------
+   Returns {min: minutes from midnight | null, kind: 'exact'|'range'|'guess'|'allday'|'none'} */
+var TIME_RE = /(^|[^\w])(\d{1,2})(?::(\d{2}))?(?![\w])/g;
+var EARLY = 7 * 60;   /* visits before 7 am are not plausible, so a bare hour that would land there is evening */
+
+function findTimes(s){
+  var out = [], m;
+  TIME_RE.lastIndex = 0;
+  while((m = TIME_RE.exec(s)) !== null){
+    var h = parseInt(m[2],10), mi = m[3] ? parseInt(m[3],10) : 0;
+    if(h > 23 || mi > 59) continue;
+    var at = m.index + m[0].length;
+    var after = s.slice(at, at + 6);
+    var ap = null;
+    if(/^\s*a\.?m\.?(?![a-z])/.test(after)) ap = 'am';
+    else if(/^\s*p\.?m\.?(?![a-z])/.test(after)) ap = 'pm';
+    out.push({h:h, m:mi, ap:ap});
+    if(out.length > 8) break;
+  }
+  return out;
+}
+function to24(t){
+  if(t.ap === 'am') return (t.h === 12 ? 0 : t.h) * 60 + t.m;
+  if(t.ap === 'pm') return (t.h === 12 ? 12 : t.h + 12) * 60 + t.m;
+  return t.h * 60 + t.m;
+}
+function parseHours(raw){
+  var s = String(raw === null || raw === undefined ? '' : raw)
+            .toLowerCase().replace(/[\u2013\u2014\u2212]/g,'-');
+  if(!s.trim()) return {min:null, kind:'none'};
+  if(/\ball\s*day\b/.test(s)) return {min:0, kind:'allday'};
+
+  var ts = findTimes(s);
+  if(!ts.length) return {min:null, kind:'none'};
+
+  var f = ts[0], n = ts[1];
+  if(f.ap) return {min:to24(f), kind:'exact'};
+  if(f.h >= 13) return {min:f.h * 60 + f.m, kind:'exact'};
+
+  var amMin = (f.h === 12 ? 0 : f.h) * 60 + f.m;
+  var pmMin = (f.h === 12 ? 12 : f.h + 12) * 60 + f.m;
+  var anyAm = false, anyPm = false, i;
+  for(i = 0; i < ts.length; i++){
+    if(ts[i].ap === 'am') anyAm = true;
+    if(ts[i].ap === 'pm') anyPm = true;
+  }
+
+  if(n && n.ap === 'pm'){
+    var end = to24(n);
+    if(n.h === 12 && n.m === 0) end = 720;      /* "12 pm" is noon */
+    if(pmMin < end) return {min:pmMin, kind:'range'};
+    if(amMin < end) return {min:(amMin >= EARLY ? amMin : pmMin), kind:'range'};
+    return {min:pmMin, kind:'range'};
+  }
+  if(n && n.ap === 'am') return {min:(amMin >= EARLY ? amMin : pmMin), kind:'range'};
+  if(anyPm) return {min:pmMin, kind:'range'};
+  if(anyAm) return {min:amMin, kind:'range'};
+  if(n && f.h > n.h) return {min:amMin, kind:'range'};   /* "11-1" means late morning */
+  if(f.h === 11) return {min:amMin, kind:'guess'};       /* a bare 11 is late morning */
+  if(f.h === 12) return {min:720 + f.m, kind:'guess'};
+  return {min:pmMin, kind:'guess'};
+}
+function fmtMin(m){
+  var h = Math.floor(m / 60) % 24, mi = m % 60;
+  var ap = h < 12 ? 'am' : 'pm', h12 = h % 12;
+  if(h12 === 0) h12 = 12;
+  return h12 + ':' + (mi < 10 ? '0' : '') + mi + ' ' + ap;
+}
+function hhmm(raw){
+  var p = parseHours(raw);
+  if(p.min === null || p.kind === 'allday') return '';
+  return pad2(Math.floor(p.min / 60)) + ':' + pad2(p.min % 60);
+}
+function pad2(n){ return (n < 10 ? '0' : '') + n; }
+function sortKey(raw){
+  var p = parseHours(raw);
+  return p.min === null ? 99999 : p.min;
+}
+function timeLabel(raw){
+  var p = parseHours(raw);
+  if(p.kind === 'allday') return 'All day';
+  if(p.min === null) return '';
+  return (p.kind === 'guess' ? '~' : '') + fmtMin(p.min);
+}
+
+/* ---------- storage ---------- */
+function normDays(d){
+  var out = {};
+  if(d && typeof d === 'object'){
+    Object.keys(d).forEach(function(k){
+      var n = parseInt(k,10);
+      if(dayByKey(n)) out[n] = typeof d[k] === 'string' ? d[k] : '';
+    });
+  }
+  return out;
+}
+function build(saved){
+  var docs = BASE.map(function(b,i){
+    return {id:'b' + i, base:true, n:b.n, days:normDays(b.d), p:false, time:'', pd:false, o:null};
+  });
+  var byId = {};
+  docs.forEach(function(d){ byId[d.id] = d; });
+
+  (saved || []).forEach(function(s){
+    if(!s || typeof s.id !== 'string') return;
+    var tm = typeof s.time === 'string' ? s.time : '';
+    var nm = (typeof s.n === 'string' && s.n.trim()) ? s.n.trim().slice(0,80) : '';
+    if(s.base){
+      var t = byId[s.id];
+      if(!t) return;
+      t.days = normDays(s.days); t.p = !!s.p; t.time = tm; t.pd = !!s.pd;
+      t.o = typeof s.o === 'number' ? s.o : null;
+      if(nm) t.n = nm;
+    }else if(nm){
+      var d2 = {id:s.id, base:false, n:nm, days:normDays(s.days), p:!!s.p, time:tm, pd:!!s.pd,
+                o:typeof s.o === 'number' ? s.o : null};
+      if(byId[d2.id]) return;
+      byId[d2.id] = d2; docs.push(d2);
+    }
+  });
+  return docs;
+}
+function payload(){
+  return {docs: state.docs.map(function(x){
+    return {id:x.id, base:!!x.base, n:x.n, days:x.days, p:!!x.p, time:x.time || '', pd:!!x.pd, o:x.o};
+  }), manual: !!state.manual};
+}
+function save(){
+  if(timer){ clearTimeout(timer); timer = null; }
+  try{
+    localStorage.setItem(KEY, JSON.stringify(payload()));
+    storeOk = true;
+    markSaved();
+  }catch(e){
+    storeOk = false;
+    renderStore();
+    markSaveFailed();
+  }
+}
+function saveSoon(){
+  markSaving();
+  if(timer) clearTimeout(timer);
+  timer = setTimeout(save, 350);
+}
+function flush(){ if(timer) save(); }
+function markSaved(){
+  var d = new Date(), h = d.getHours(), m = d.getMinutes();
+  var ap = h < 12 ? 'am' : 'pm', h12 = h % 12; if(h12 === 0) h12 = 12;
+  var s = $('saveState');
+  s.textContent = 'Saved \u00b7 ' + h12 + ':' + pad2(m) + ' ' + ap;
+  s.className = 'saved ok';
+}
+function markSaving(){ var s = $('saveState'); s.textContent = 'Saving\u2026'; s.className = 'saved'; }
+function markSaveFailed(){ var s = $('saveState'); s.textContent = 'Not saving \u2014 use Backup'; s.className = 'saved bad'; }
+
+function load(){
+  try{ localStorage.setItem('__probe','1'); localStorage.removeItem('__probe'); storeOk = true; }
+  catch(e){ storeOk = false; }
+
+  var saved = null, man = false, raw = null;
+  try{ raw = localStorage.getItem(KEY); }catch(e){ storeOk = false; }
+  if(raw){
+    try{
+      var s = JSON.parse(raw);
+      if(s && Array.isArray(s.docs)){ saved = s.docs; man = !!s.manual; }
+      else { corrupt = true; }
+    }catch(e){
+      corrupt = true;
+    }
+    if(corrupt){
+      try{ if(!localStorage.getItem(RECOVERY_KEY)) localStorage.setItem(RECOVERY_KEY, raw); }catch(e){}
+    }
+  }
+  state.docs = build(saved);
+  state.manual = man;
+}
+
+/* ---------- what shows ---------- */
+function refDay(){
+  if(filter !== null) return filter;
+  var w = new Date().getDay();
+  return dayByKey(w) ? w : null;
+}
+function visible(){
+  var q = search.trim().toLowerCase();
+  var l = state.docs.filter(function(x){
+    if(filter !== null && !Object.prototype.hasOwnProperty.call(x.days, filter)) return false;
+    return !q || x.n.toLowerCase().indexOf(q) > -1;
+  });
+  if(filter !== null){
+    l.sort(function(a,b){
+      var d = sortKey(a.days[filter]) - sortKey(b.days[filter]);
+      return d !== 0 ? d : (a.n.toLowerCase() < b.n.toLowerCase() ? -1 : 1);
+    });
+  }
+  return l;
+}
+
+function renderFilter(){
+  var b = $('filter'); b.innerHTML = '';
+  b.appendChild(el('button', {class:'chip' + (filter === null ? ' on' : ''), type:'button',
+    text:'All (' + state.docs.length + ')', onclick:function(){ filter = null; renderAll(); }}));
+  DAYS.forEach(function(d){
+    var n = state.docs.filter(function(x){ return Object.prototype.hasOwnProperty.call(x.days, d.k); }).length;
+    b.appendChild(el('button', {class:'chip' + (filter === d.k ? ' on' : ''), type:'button',
+      text:d.s + ' (' + n + ')', 'aria-label':d.l + ', ' + n + ' doctors',
+      onclick:function(){ filter = d.k; renderAll(); }}));
+  });
+}
+
+function dayEditor(map, cbs, firstKey){
+  var wrap = el('div', {class:'editor'});
+  var chips = el('div', {class:'chips'});
+  DAYS.forEach(function(d){
+    var on = Object.prototype.hasOwnProperty.call(map, d.k);
+    chips.appendChild(el('button', {class:'chip' + (on ? ' on' : ''), type:'button', text:d.l,
+      'aria-pressed': on ? 'true' : 'false',
+      onclick:function(){
+        if(on){ delete map[d.k]; } else { map[d.k] = ''; }
+        if(cbs.onToggle) cbs.onToggle();
+      }}));
+  });
+  wrap.appendChild(chips);
+
+  var sel = DAYS.filter(function(d){ return Object.prototype.hasOwnProperty.call(map, d.k); });
+  if(sel.length && firstKey !== null && firstKey !== undefined){
+    sel.sort(function(a,b){ return (a.k === firstKey ? 0 : 1) - (b.k === firstKey ? 0 : 1); });
+  }
+  if(sel.length){
+    var grid = el('div', {class:'grid2'});
+    sel.forEach(function(d){
+      var inp = el('input', {type:'text', value:map[d.k], placeholder:'e.g. 4 - 10 pm',
+        'aria-label':'Hours on ' + d.l, enterkeyhint:'done', autocorrect:'off', autocapitalize:'off', spellcheck:'false'});
+      inp.addEventListener('input', function(){ map[d.k] = inp.value; if(cbs.onInput) cbs.onInput(); });
+      inp.addEventListener('change', function(){ map[d.k] = inp.value; if(cbs.onCommit) cbs.onCommit(); });
+      grid.appendChild(el('label', {}, el('span', {text:d.s}), inp));
+    });
+    wrap.appendChild(grid);
+  }
+  return wrap;
+}
+
+function renderNew(){
+  var b = $('newdays'); b.innerHTML = '';
+  b.appendChild(dayEditor(newDays, {onToggle: renderNew}));
+}
+
+function docCard(x){
+  var card = el('div', {class:'card'});
+  var nameEl = el('div', {class:'name', text:x.n});
+  card.appendChild(nameEl);
+
+  var hrs = null, when = null;
+  if(filter !== null){
+    var raw = x.days[filter];
+    hrs = el('span', {class:'hrs', text: raw || 'No hours set'});
+    var lab = timeLabel(raw);
+    var bare = /^[\s\d:.]*(a\.?m\.?|p\.?m\.?)?$/i.test(raw || '');
+    when = el('span', {class:'pill hit', text: lab || '\u2014'});
+    if(!lab || bare) when.style.display = 'none';
+    card.appendChild(el('div', {class:'today'}, el('span', {text:dayName(filter)}), hrs, when));
+  }else{
+    var pills = el('div', {class:'chips'});
+    DAYS.forEach(function(d){
+      if(!Object.prototype.hasOwnProperty.call(x.days, d.k)) return;
+      var v = x.days[d.k];
+      pills.appendChild(el('span', {class:'pill', text: v ? d.s + ' \u00b7 ' + v : d.s}));
+    });
+    card.appendChild(pills);
+  }
+
+  var acts = el('div', {class:'acts'});
+  acts.appendChild(el('button', {class:'sm' + (x.p ? ' on' : ''), type:'button',
+    text: x.p ? 'In plan' : 'Add to plan',
+    'aria-pressed': x.p ? 'true' : 'false',
+    onclick:function(){ togglePlan(x); }}));
+  acts.appendChild(el('button', {class:'sm' + (editing === x.id ? ' on' : ''), type:'button',
+    text: editing === x.id ? 'Done' : 'Edit',
+    onclick:function(){ editing = (editing === x.id ? null : x.id); confirming = null; renderList(); }}));
+
+  if(!x.base){
+    acts.appendChild(el('span', {class:'spacer'}));
+    acts.appendChild(el('button', {class:'sm' + (confirming === x.id ? ' on' : ''), type:'button',
+      text: confirming === x.id ? 'Tap again to delete' : 'Delete',
+      onclick:function(){
+        if(confirming === x.id){
+          state.docs = state.docs.filter(function(d){ return d !== x; });
+          confirming = null; editing = null;
+          save(); renderAll(); toast('Deleted ' + x.n);
+        }else{
+          confirming = x.id; renderList();
+        }
+      }}));
+  }
+  card.appendChild(acts);
+
+  if(editing === x.id){
+    var ed = el('div', {class:'editor'});
+    var nm = el('input', {type:'text', value:x.n, 'aria-label':'Doctor name', placeholder:'Doctor name',
+      enterkeyhint:'done', autocorrect:'off', autocapitalize:'off'});
+    nm.addEventListener('input', function(){
+      var v = nm.value.replace(/^\s+/,'').slice(0,80);
+      x.n = v; saveSoon();
+    });
+    nm.addEventListener('change', function(){
+      var v = nm.value.trim().slice(0,80);
+      if(!v){ nm.value = x.n; return; }
+      x.n = v; nm.value = v; nameEl.textContent = v; save();
+    });
+    ed.appendChild(el('div', {class:'muted', text:'Name'}));
+    ed.appendChild(nm);
+    ed.appendChild(el('div', {class:'muted', text:'Days and hours'}));
+    ed.appendChild(dayEditor(x.days, {
+      onToggle:function(){ save(); renderAll(); },
+      onInput:function(){ saveSoon(); },
+      onCommit:function(){
+        save();
+        if(hrs) hrs.textContent = x.days[filter] || 'No hours set';
+        if(when){
+          var lab = timeLabel(x.days[filter]);
+          when.textContent = lab || '\u2014';
+          when.style.display = lab ? '' : 'none';
+        }
+      }
+    }, filter));
+    card.appendChild(ed);
+  }
+  return card;
+}
+
+function renderList(){
+  var l = $('list'); l.innerHTML = '';
+  var vis = visible();
+  $('cnt').textContent = vis.length + (vis.length === 1 ? ' doctor' : ' doctors');
+  if(!vis.length){
+    var msg;
+    if(search) msg = 'No doctor matches that name.';
+    else if(filter !== null) msg = 'No doctors available on ' + dayName(filter) + '.';
+    else msg = 'No doctors yet. Add one below.';
+    l.appendChild(el('div', {class:'empty', text:msg}));
+    return;
+  }
+  vis.forEach(function(x){ l.appendChild(docCard(x)); });
+}
+
+function planItems(){
+  var items = state.docs.filter(function(d){ return d.p; });
+  if(state.manual){
+    items.sort(function(a,b){
+      var oa = typeof a.o === 'number' ? a.o : 1e9, ob = typeof b.o === 'number' ? b.o : 1e9;
+      return oa !== ob ? oa - ob : planOrder(a,b);
+    });
+  }else items.sort(planOrder);
+  return items;
+}
+function planOrder(a,b){
+  var ka = a.time || '99:99', kb = b.time || '99:99';
+  if(ka !== kb) return ka < kb ? -1 : 1;
+  return a.n.toLowerCase() < b.n.toLowerCase() ? -1 : a.n.toLowerCase() > b.n.toLowerCase() ? 1 : 0;
+}
+function togglePlan(x){
+  x.p = !x.p;
+  if(x.p){
+    var rd = refDay();
+    x.time = (rd !== null && Object.prototype.hasOwnProperty.call(x.days, rd)) ? hhmm(x.days[rd]) : '';
+    var mx = -1;
+    state.docs.forEach(function(d){ if(d !== x && d.p && typeof d.o === 'number' && d.o > mx) mx = d.o; });
+    x.o = mx + 1;
+  }else{
+    x.time = ''; x.pd = false; x.o = null;
+  }
+  save(); renderAll();
+}
+function setManual(on){
+  if(on === state.manual) return;
+  if(on){ planItems().forEach(function(x,i){ x.o = i; }); }
+  state.manual = on; save(); renderPlan();
+}
+function move(x,dir){
+  var items = planItems(), i = items.indexOf(x), j = i + dir;
+  if(j < 0 || j >= items.length) return;
+  items.splice(i,1); items.splice(j,0,x);
+  items.forEach(function(d,k){ d.o = k; });
+  save(); renderPlan();
+}
+function renderPlan(){
+  var box = $('plan'); box.innerHTML = '';
+  var m = $('mode'); m.innerHTML = '';
+  m.appendChild(el('button', {class:'chip' + (!state.manual ? ' on' : ''), type:'button',
+    text:'Sort by time', 'aria-pressed': !state.manual ? 'true' : 'false',
+    onclick:function(){ setManual(false); }}));
+  m.appendChild(el('button', {class:'chip' + (state.manual ? ' on' : ''), type:'button',
+    text:'My order', 'aria-pressed': state.manual ? 'true' : 'false',
+    onclick:function(){ setManual(true); }}));
+
+  var items = planItems();
+  $('pc').textContent = items.length + (items.length === 1 ? ' doctor' : ' doctors');
+  if(!items.length){
+    box.appendChild(el('div', {class:'empty', text:'Tap \u201cAdd to plan\u201d on a doctor and they will show up here.'}));
+    return;
+  }
+  if(state.manual && items.length > 1){
+    box.appendChild(el('div', {class:'muted', text:'Use the arrows to move a doctor up or down. Changing a time will not reorder the list.'}));
+  }
+  var rd = refDay();
+  items.forEach(function(x, idx){
+    var t = el('input', {type:'time', value:x.time, 'aria-label':'Visit time for ' + x.n});
+    t.addEventListener('change', function(){
+      x.time = t.value; save();
+      if(!state.manual) renderPlan();
+    });
+
+    var slot = '';
+    if(rd !== null && Object.prototype.hasOwnProperty.call(x.days, rd)){
+      slot = 'Available ' + dayName(rd) + (x.days[rd] ? ': ' + x.days[rd] : '');
+    }
+
+    var head = el('div', {class:'planrow'},
+      el('span', {class:'ord', text:String(idx + 1)}),
+      el('span', {class:'name', style: x.pd ? 'text-decoration:line-through;color:var(--muted)' : '', text:x.n}),
+      t);
+
+    var foot = el('div', {class:'acts'});
+    foot.appendChild(el('button', {class:'sm' + (x.pd ? ' on' : ''), type:'button',
+      text: x.pd ? 'Visited' : 'Mark visited',
+      onclick:function(){ x.pd = !x.pd; save(); renderPlan(); }}));
+    var right = el('div', {class:'acts', style:'margin-left:auto'});
+    foot.appendChild(right);
+    if(state.manual){
+      var up = el('button', {class:'sm icon', type:'button', text:'\u2191', 'aria-label':'Move ' + x.n + ' up',
+        onclick:function(){ move(x,-1); }});
+      if(idx === 0) up.disabled = true;
+      var dn = el('button', {class:'sm icon', type:'button', text:'\u2193', 'aria-label':'Move ' + x.n + ' down',
+        onclick:function(){ move(x,1); }});
+      if(idx === items.length - 1) dn.disabled = true;
+      right.appendChild(up); right.appendChild(dn);
+    }
+    right.appendChild(el('button', {class:'sm', type:'button', text:'Remove', 'aria-label':'Remove ' + x.n + ' from plan',
+      onclick:function(){ x.p = false; x.time = ''; x.pd = false; x.o = null; save(); renderAll(); }}));
+
+    var card = el('div', {class:'card', style: x.pd ? 'border-color:var(--ok)' : ''}, head);
+    if(slot) card.appendChild(el('div', {class:'planmeta', text:slot}));
+    card.appendChild(foot);
+    box.appendChild(card);
+  });
+}
+
+function renderStore(){
+  var s = $('store');
+  if(!storeOk){
+    s.textContent = 'This iPhone is not allowing saves (this happens in Private Browsing). The doctors are still here, but use the backup below so your plan is not lost.';
+    s.className = 'warn';
+  }else if(corrupt){
+    s.textContent = 'The last save could not be read, so the built-in list is showing. A copy of the unreadable save was kept on this iPhone.';
+    s.className = 'warn';
+  }else{
+    s.textContent = 'Names and hours are built in. Your plan and any changes you make are saved on this iPhone automatically.';
+    s.className = 'muted';
+  }
+}
+function renderAll(){ renderFilter(); renderList(); renderPlan(); renderStore(); }
+
+function toast(msg){
+  var t = $('toast');
+  t.textContent = msg; t.className = 'toast on';
+  if(toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ t.className = 'toast'; }, 2400);
+}
+
+/* ---------- add ---------- */
+$('add').addEventListener('click', function(){
+  var n = $('nm').value.trim();
+  if(!n){ $('aerr').textContent = 'Enter the doctor name first.'; return; }
+  if(!Object.keys(newDays).length){ $('aerr').textContent = 'Pick at least one day.'; return; }
+  $('aerr').textContent = '';
+
+  var copy = {};
+  Object.keys(newDays).forEach(function(k){ copy[k] = newDays[k]; });
+  var doc = {id:uid(), base:false, n:n.slice(0,80), days:copy, p:false, time:'', pd:false, o:null};
+  state.docs.push(doc);
+
+  $('nm').value = ''; newDays = {};
+  renderNew(); save();
+
+  if(filter !== null && !Object.prototype.hasOwnProperty.call(doc.days, filter)){
+    filter = null;
+    renderAll();
+    toast('Added ' + doc.n + ' \u00b7 showing all days');
+  }else{
+    renderAll();
+    toast('Added ' + doc.n);
+  }
+});
+$('nm').addEventListener('input', function(){ $('aerr').textContent = ''; });
+$('nm').addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); $('add').click(); } });
+
+/* ---------- search ---------- */
+$('s').addEventListener('input', function(){ search = $('s').value; renderList(); });
+$('s').addEventListener('search', function(){ search = $('s').value; renderList(); });
+
+/* ---------- backup ---------- */
+$('bcopy').addEventListener('click', function(){
+  var t = JSON.stringify(payload());
+  var ta = $('bk');
+  ta.value = t;
+  var done = function(m){ $('bmsg').textContent = m; };
+  try{
+    ta.focus(); ta.select();
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(t).then(function(){ done('Copied. Paste it into a note.'); },
+        function(){ done('Long-press the text above and copy it.'); });
+    }else done('Long-press the text above and copy it.');
+  }catch(e){ done('Long-press the text above and copy it.'); }
+});
+var restoreArm = 0;
+$('brest').addEventListener('click', function(){
+  var ta = $('bk'), txt = ta.value.trim();
+  if(!txt){ $('bmsg').textContent = 'Paste a backup first.'; restoreArm = 0; return; }
+  var parsed = null;
+  try{
+    parsed = JSON.parse(txt);
+    if(!parsed || !Array.isArray(parsed.docs)) throw new Error('bad');
+  }catch(e){
+    $('bmsg').textContent = 'That backup is not valid. Make sure you pasted all of it.';
+    restoreArm = 0; return;
+  }
+  if(restoreArm !== 1){
+    restoreArm = 1;
+    this.textContent = 'Tap again to replace everything';
+    $('bmsg').textContent = 'This replaces the whole list with the backup.';
+    setTimeout(function(){ restoreArm = 0; $('brest').textContent = 'Restore'; }, 6000);
+    return;
+  }
+  restoreArm = 0; $('brest').textContent = 'Restore';
+  state.docs = build(parsed.docs);
+  state.manual = !!parsed.manual;
+  editing = null; confirming = null;
+  save(); renderAll();
+  $('bmsg').textContent = 'Backup restored.';
+  toast('Backup restored');
+});
+
+/* ---------- never lose what was typed ---------- */
+document.addEventListener('visibilitychange', function(){
+  if(document.visibilityState === 'hidden') flush();
+});
+window.addEventListener('pagehide', flush);
+window.addEventListener('beforeunload', flush);
+document.addEventListener('blur', flush, true);
+
+/* ---------- go ---------- */
+load();
+filter = refDay();
+renderNew();
+renderAll();
+renderStore();
+if(corrupt) toast('A save could not be read \u2014 see Backup');
+if(!storeOk) toast('This iPhone is blocking saves');
+
+if('serviceWorker' in navigator){
+  window.addEventListener('load', function(){
+    navigator.serviceWorker.register('sw.js').catch(function(){});
+  });
+}
+})();
+</script>
+</body>
+</html>
